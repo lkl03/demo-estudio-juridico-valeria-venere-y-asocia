@@ -1,2 +1,7 @@
-# demo-estudio-juridico-valeria-venere-y-asocia
-Demo web para Estudio Jurídico Valeria Venere y Asociados — diseñada por eterlab.
+# Estudio Jurídico Valeria Venere y Asociados
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
